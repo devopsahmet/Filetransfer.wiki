@@ -4,6 +4,8 @@ Would you like to send a large file easily, CAD drawing, mp4, or report with lot
 
 The Estonian-based startup SendGB.com provides file sharing in 12 languages. With SendGB, it is possible to share large files up to 5 GB easily and quickly without being a member. The sent files are automatically deleted from the servers after 1 to 90 days selected by the user. Up to 500 files can be sent to 20 recipients at the same time. If requested, the files are also deleted after downloading. Thus, the shared files are quickly deleted from the servers. There is also the option to set a password at the time of shipment for users who value extra security. Users can set passwords for each file transfer.
 
+![File Transfer](https://www.sendgb.com/static/c/back.jpg)
+
 The important difference that rivals SendGB.com from its peers is that it gives importance to speed. The biggest problem in file sharing is the upload and download speed of large files. Some services limit the file upload and download speed when they provide free services. However, users in SendGB are not limited when uploading and downloading files. If the internet speed allows, users can use SendGB up to 500 Mbps speed.
 
 # Send large files securely
