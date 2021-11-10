@@ -14,7 +14,7 @@ Wondering how to securely email a large file, or what happens to your email atta
 
 You can also protect a shared link with a password and set a period of validity after which your link will no longer be active.
 
-Are you ready to deliver the final video or ad campaign content in full resolution? With SendGB Extra, you can send files up to 20 GB at a time. Do you need to keep your transfers longer? SendGB Extra helps you keep your transfers up to 1 TB.
+Are you ready to deliver the final video or ad campaign content in full resolution? With [SendGB Extra](https://www.sendgb.com/en/sendgb-extra.html), you can send files up to 20 GB at a time. Do you need to keep your transfers longer? SendGB Extra helps you keep your transfers up to 1 TB.
 
 SendGB is free for file transfers up to 5 GB without signing up! 
 
